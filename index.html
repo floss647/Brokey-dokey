@@ -1,13 +1,56 @@
 <!doctype html>
-<html lang="en">
-  <head><script src="https://cdn.tailwindcss.com"></script>
+<html lang="en-GB">
+  <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
+    <meta name="theme-color" content="#E8457C" />
+    <title>BrokeyDokey · Empty your tech drawer, win cash</title>
+    <meta
+      name="description"
+      content="Bag up your old phones, laptops and cables. We wipe or shred every device, you get proof, and every item is a ticket in our monthly cash draw."
+    />
+    <meta property="og:title" content="Your tech drawer could win you £1,000" />
+    <meta
+      property="og:description"
+      content="Free bag. Free drop-off. Every old device is a ticket in the monthly BrokeyDokey draw, and your data is destroyed with proof."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://brokeydokey.com" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <div id="root"></div>
+
+    <!--
+      Netlify Forms reads these hidden copies at deploy time so it knows each
+      form's fields. The real forms live in the React pages and post the same
+      field names. Keep the two in sync.
+    -->
+    <div hidden aria-hidden="true">
+      <form name="bag-request" data-netlify="true" netlify-honeypot="bot-field">
+        <input name="name" /><input name="email" /><input name="phone" />
+        <input name="address" /><input name="postcode" /><input name="method" />
+        <input name="items" /><input name="estimate" /><input name="marketing" />
+      </form>
+      <form name="free-entry" data-netlify="true" netlify-honeypot="bot-field">
+        <input name="name" /><input name="email" /><input name="postcode" />
+      </form>
+      <form name="partner-enquiry" data-netlify="true" netlify-honeypot="bot-field">
+        <input name="name" /><input name="email" /><input name="organisation" />
+        <input name="type" /><textarea name="message"></textarea>
+      </form>
+      <form name="buyer-signup" data-netlify="true" netlify-honeypot="bot-field">
+        <input name="name" /><input name="email" /><input name="business" />
+        <input name="location" /><input name="wants" /><input name="volume" />
+        <textarea name="notes"></textarea>
+      </form>
+      <form name="school-signup" data-netlify="true" netlify-honeypot="bot-field">
+        <input name="name" /><input name="email" /><input name="school" />
+        <input name="postcode" /><input name="pupils" />
+      </form>
+    </div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
